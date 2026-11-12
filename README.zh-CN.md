@@ -47,9 +47,16 @@ MCP 服务器用于从任何 MCP 客户端（如 Claude Desktop、Cursor）直�
 
 ### 前提条件
 
+* Elasticsearch 8.x（推荐，当前主要兼容目标）
 * Elasticsearch 实例
 * Elasticsearch 认证凭据（API 密钥或用户名/密码）
 * MCP 客户端（如 Claude Desktop、Cursor）
+
+> [!NOTE]
+> 本项目依赖 Node.js 客户端 `@elastic/elasticsearch@^8.17.1`；该客户端依赖版本不等同于 Elasticsearch 服务端的最低版本。
+> Elastic 官方兼容矩阵按大版本对应客户端与服务端，并说明客户端可向前兼容同一大版本内更高的次版本。
+> 本仓库不声明所有 Elasticsearch 8.x 的次版本或补丁版本都已验证；`npm test` 当前只执行 TypeScript 编译，不能据此证明与 Elasticsearch 服务端的兼容性。
+> Elasticsearch 7.x、9.x 及其他主版本尚未经过验证。
 
 ### 安装与设置
 

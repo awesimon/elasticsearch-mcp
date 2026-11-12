@@ -48,9 +48,16 @@ This server connects agents to your Elasticsearch data using the Model Context P
 
 ### Prerequisites
 
+* Elasticsearch 8.x (recommended; this is the current primary compatibility target)
 * An Elasticsearch instance
 * Elasticsearch authentication credentials (API key or username/password)
 * MCP Client (e.g. Claude Desktop, Cursor)
+
+> [!NOTE]
+> This project depends on the Node.js client `@elastic/elasticsearch@^8.17.1`. That client dependency is not a minimum Elasticsearch server version.
+> Elastic's official compatibility matrix aligns client and server major versions and describes forward compatibility with higher minor versions within the same major version.
+> This repository does not claim that every Elasticsearch 8.x minor or patch release has been validated; `npm test` currently runs TypeScript compilation only and does not establish Elasticsearch server compatibility.
+> Elasticsearch 7.x, 9.x, and other major versions have not been validated.
 
 ### Installation & Setup
 
