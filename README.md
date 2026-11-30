@@ -1,3 +1,5 @@
+
+
 # Elasticsearch MCP Server
 
 [English](./README.md) | [中文](./README.zh-CN.md)
@@ -30,7 +32,7 @@ This server connects agents to your Elasticsearch data using the Model Context P
 * `create_mapping`: Create or update mapping structure for an Elasticsearch index
 
 #### Search & Data Operations
-* `search`: Perform an Elasticsearch search with the provided query DSL
+* `search`: Perform an Elasticsearch search with the provided query DSL. Highlights are always enabled.
 * `bulk`: Bulk data into an Elasticsearch index
 
 #### Template Management
